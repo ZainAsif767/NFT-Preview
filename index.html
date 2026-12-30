@@ -1,53 +1,110 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <!-- displays site properly based on user's device -->
-
-  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Equilibrium #3429 by Jules Wyvern · Equilibrium Gallery</title>
+  <meta name="description" content="View Equilibrium #3429, a digital artwork by Jules Wyvern. Inspect the translucent cube, light and reflections in detail and see the original NFT listing.">
+  <meta name="theme-color" content="#f6f6f2">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Equilibrium #3429 by Jules Wyvern">
+  <meta property="og:description" content="Explore the artwork and original NFT listing in Equilibrium Gallery.">
+  <meta property="og:image" content="/social.png">
+  <meta property="og:image:alt" content="Equilibrium #3429, a luminous cube balanced on one corner">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="images/cube.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
-  <title>Frontend Mentor | NFT preview card component</title>
+  <script src="gallery.js" defer></script>
 </head>
-
 <body>
-  <div class="card">
-    <div class="card-container">
-      <div class="header">
-        <img src="./images/image-equilibrium.jpg" alt="Equilibrium" class="main-img">
-        <div class="overlay"></div>
-        <img src="./images/icon-view.svg" alt="view" class="view">
-      </div>
-      <div class="main">
-        <h2 class="title">Equilibrium #3429</h2>
-        <p class="content">
-          Our Equilibrium collection promotes balance and calm.
-        </p>
-        <div class="icons">
-          <div class="eth"><img src="./images/icon-ethereum.svg" alt="eth">
-            <span>0.041 ETH</span>
-          </div>
-          <div class="time">
-            <img src="./images/icon-clock.svg" alt="clock">
-            <span>3 days left</span>
-          </div>
-        </div>
-      </div>
-      <div class="divider"></div>
-      <div class="footer">
-        <img src="./images/image-avatar.png" alt="avatar">
-        <p>Creation of <b>Jules Wyvern</b>
-        </p>
-      </div>
+  <a class="skip" href="#artwork">Skip to artwork</a>
+  <header class="masthead">
+    <div class="brand"><img src="images/cube.svg#ink" width="36" height="40" alt="">Equilibrium</div>
+    <div class="actions" hidden>
+      <button id="save" type="button" aria-pressed="false" aria-label="Save artwork">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18l-7-4.5L5 21Z"/></svg>
+        <span>Save</span>
+      </button>
+      <button id="share" type="button" aria-haspopup="dialog">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V2m-5 5 5-5 5 5M5 11H3v10h18V11h-2"/></svg>
+        Share
+      </button>
     </div>
-  </div>
+  </header>
+  <main id="artwork" tabindex="-1">
+    <figure>
+      <a class="print" href="images/image-equilibrium.jpg" aria-label="Inspect Equilibrium #3429">
+        <img src="images/image-equilibrium.jpg" alt="A translucent cube balancing on one corner, refracting pink and turquoise light over a deep blue reflection." width="604" height="604" fetchpriority="high">
+      </a>
+      <figcaption class="label">
+        <span>Fig. 01</span>
+        <span>604 × 604 px</span>
+      </figcaption>
+    </figure>
+    <article>
+      <h1>Equilibrium <i>#3429</i></h1>
+      <p class="artist"><img src="images/image-avatar.png" alt="" width="42" height="42">By <strong>Jules Wyvern</strong></p>
+      <p class="description">Our Equilibrium collection promotes balance and calm.</p>
+      <dl aria-label="Original listing snapshot">
+        <div>
+          <dt class="label">Listed price</dt>
+          <dd>
+            <svg aria-hidden="true" viewBox="0 0 16 26"><path fill="currentColor" stroke="none" d="M8 0 0 13l8 4.7 8-4.7ZM0 14.6 8 26l8-11.4-8 4.7Z"/></svg>
+            0.041 ETH
+          </dd>
+        </div>
+        <div>
+          <dt class="label">Listing snapshot</dt>
+          <dd>
+            <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            3 days left
+          </dd>
+        </div>
+      </dl>
+      <a class="primary" href="images/image-equilibrium.jpg">
+        View artwork
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>
+      </a>
+    </article>
+  </main>
+  <footer class="credits">
+    <span>Challenge by <a href="https://www.frontendmentor.io/challenges/nft-preview-card-component-SbdUL_w0U">Frontend Mentor</a></span>
+    <span>Built by <a href="https://github.com/ZainAsif767">Zain Asif</a></span>
+  </footer>
+  <p role="status" id="notice"></p>
 
-<div class="attribution">
-
-    <a href="https://github.com/ZainAsif767"> Zain Asif </a>
-  </div>
+  <dialog class="viewer" aria-labelledby="viewer-title">
+    <header>
+      <h2 id="viewer-title">Equilibrium <i>#3429</i></h2>
+      <form method="dialog"><button aria-label="Close viewer" autofocus>
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m4 4 16 16M20 4 4 20"/></svg>
+      </button></form>
+    </header>
+    <div class="stage" tabindex="0" role="group" aria-label="Artwork" aria-describedby="hint">
+      <img src="images/image-equilibrium.jpg" alt="Equilibrium #3429 by Jules Wyvern" draggable="false">
+    </div>
+    <footer>
+      <p id="hint" class="label">Tap to zoom · Drag or use arrows to pan</p>
+      <div>
+        <button id="out" aria-label="Zoom out"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18"/></svg></button>
+        <output class="label" aria-label="Zoom">100%</output>
+        <button id="in" aria-label="Zoom in"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18M12 3v18"/></svg></button>
+        <button id="fit">Reset</button>
+      </div>
+    </footer>
+  </dialog>
+  <dialog class="sharing" aria-labelledby="share-title">
+    <header>
+      <h2 id="share-title">Share artwork</h2>
+      <form method="dialog"><button aria-label="Close sharing">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m4 4 16 16M20 4 4 20"/></svg>
+      </button></form>
+    </header>
+    <p><img src="images/image-equilibrium.jpg" width="72" height="72" alt="">Equilibrium #3429</p>
+    <input type="text" aria-label="Artwork link" readonly>
+    <button id="copy" class="primary" autofocus>Copy link</button>
+    <p role="status"></p>
+  </dialog>
 </body>
-
 </html>
