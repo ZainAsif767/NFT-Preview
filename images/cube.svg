@@ -1,0 +1,5 @@
+<svg id="ink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 40" fill="none" stroke="#10171c" stroke-width="2.1" stroke-linejoin="round">
+  <path d="M18 1.6 34 10.8v18.4L18 38.4 2 29.2V10.8Z"/>
+  <path d="m2 10.8 16 9.3 16-9.3M18 20.1v18.3M10 15.4l16-9.2M10 15.4v9.2l8 4.6 16-9.3"/>
+  <style>@media(prefers-color-scheme:dark){:root:not(:target){stroke:#f6f6f2}}</style>
+</svg>
